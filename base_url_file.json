@@ -1,4 +1,3 @@
 {
-"baseurl_live":"https://govexam.infinityfree.io/backend_laravel",
-"baseurl":"http://127.0.0.1:8000"
+"baseurl":"https://govexam.infinityfree.io/backend_laravel"
 }
